@@ -1,0 +1,35 @@
+??Shallow Copy
+
+const naveen ={
+    age: 26,
+    address: {city:"Bangalore", state:"Karnataka"}
+}
+const newnaveen={ ...naveen };
+newnaveen.address.state="AP"
+console.log(newnaveen);
+console.log(naveen);
+
+
+//{ age: 26, address: { city: 'Bangalore', state: 'AP' } }
+  { age: 26, address: { city: 'Bangalore', state: 'AP' } }
+
+
+
+
+
+
+
+  ??Deep Copy
+
+  const person={
+    name: "Ram",
+    address:{city: "Paris"}
+}
+const deep = structuredClone(person);
+deep.address.city="London";
+console.log(person);
+console.log(deep);
+
+
+//{ name: 'Ram', address: { city: 'Paris' } }
+{ name: 'Ram', address: { city: 'London' } }
